@@ -1,0 +1,21 @@
+.profile-user-id {
+  margin: 0 0 15px;
+  color: #262626;
+  font-size: 14px;
+}
+
+.profile-stories,
+.profile-posts {
+  list-style-type: none;
+  padding: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.profile-story-item {
+  list-style-type: none;
+}
+
+.profile-post-item {
+  list-style-type: none;
+}

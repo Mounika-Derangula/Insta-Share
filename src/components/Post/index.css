@@ -1,0 +1,131 @@
+.post-card {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto 24px;
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.post-header {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.post-author-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-username {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.post-content {
+  padding: 12px 16px 16px;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.action-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+}
+
+.likes-count {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.post-caption {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #262626;
+}
+
+.post-caption span,
+.comments-container span {
+  font-weight: 600;
+}
+
+.comments-container {
+  margin-bottom: 10px;
+}
+
+.comments-container p {
+  margin: 4px 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: #262626;
+}
+
+.created-time {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: #989898;
+}
+
+@media screen and (max-width: 767px) {
+  .post-card {
+    margin-bottom: 16px;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+  }
+
+  .post-header {
+    height: 60px;
+    padding: 10px 12px;
+  }
+
+  .post-author-image {
+    width: 36px;
+    height: 36px;
+  }
+
+  .post-content {
+    padding: 10px 12px 14px;
+  }
+
+  .action-button {
+    font-size: 22px;
+  }
+}

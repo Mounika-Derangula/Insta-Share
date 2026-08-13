@@ -1,0 +1,50 @@
+.user-story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+}
+
+.user-story-button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.user-story-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.user-story-name {
+  margin: 8px 0 0;
+  width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #262626;
+  font-size: 12px;
+}
+
+@media screen and (max-width: 576px) {
+  .user-story-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .user-story-name {
+    width: 75px;
+    font-size: 11px;
+  }
+
+  .user-story-item {
+    padding: 6px;
+  }
+}

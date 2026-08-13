@@ -1,0 +1,120 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.login-container {
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+.login-image-container {
+  width: 55%;
+}
+
+.login-image {
+  width: 100%;
+  display: block;
+}
+
+.login-form-container {
+  width: 350px;
+  padding: 35px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.website-logo {
+  width: 180px;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+.website-name {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #262626;
+  margin-top: 8px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  color: #262626;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-form input {
+  height: 40px;
+  background-color: #eeeeee;
+  border: 1px solid #d7dfe9;
+  border-radius: 3px;
+  outline: none;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.login-form button {
+  height: 40px;
+  background-color: #4094ef;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.error-message {
+  color: #ff0b37;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+@media screen and (max-width: 767px) {
+  .login-page {
+    padding: 20px;
+  }
+
+  .login-container {
+    width: 100%;
+    display: block;
+  }
+
+  .login-image-container {
+    display: none;
+  }
+
+  .login-form-container {
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+    box-shadow: none;
+    padding: 20px;
+  }
+
+  .website-logo {
+    width: 160px;
+  }
+}

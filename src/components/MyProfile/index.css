@@ -1,0 +1,244 @@
+.my-profile-page {
+  min-height: calc(100vh - 64px);
+  background-color: #ffffff;
+  padding: 40px 20px;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+
+
+.profile-top-section {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  margin-bottom: 35px;
+}
+
+.profile-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  margin: 0 0 25px;
+  font-size: 28px;
+  font-weight: 400;
+  color: #262626;
+}
+
+.profile-counts {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  margin-bottom: 20px;
+}
+
+.profile-counts div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-counts p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.profile-counts span {
+  font-size: 16px;
+  color: #262626;
+}
+
+.profile-bio {
+  margin: 0;
+  max-width: 600px;
+  font-size: 14px;
+  line-height: 22px;
+  color: #262626;
+}
+
+
+
+.profile-stories {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0 35px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.profile-story-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+
+.posts-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 0 20px;
+}
+
+.posts-heading svg {
+  font-size: 22px;
+}
+
+.posts-heading h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+
+
+.profile-posts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.profile-post-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+
+
+.no-posts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+.no-posts h2 {
+  font-size: 20px;
+}
+
+
+
+.loader-container {
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader-container p {
+  color: #4094ef;
+  font-size: 18px;
+}
+
+
+
+.failure-view {
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.failure-image {
+  width: 250px;
+  max-width: 90%;
+}
+
+.failure-view h1 {
+  font-size: 20px;
+  color: #262626;
+}
+
+.retry-button {
+  background-color: #4094ef;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+
+
+@media screen and (max-width: 767px) {
+  .my-profile-page {
+    padding: 25px 12px;
+  }
+
+  .profile-top-section {
+    gap: 25px;
+    align-items: flex-start;
+  }
+
+  .profile-image {
+    width: 96px;
+    height: 96px;
+  }
+
+  .profile-name {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .profile-counts {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .profile-counts div {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .profile-counts p,
+  .profile-counts span {
+    font-size: 12px;
+  }
+
+  .profile-bio {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .profile-stories {
+    gap: 15px;
+    overflow-x: auto;
+  }
+
+  .profile-story-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .profile-posts {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+  }
+
+  .posts-heading {
+    padding: 20px 0 15px;
+  }
+
+  .posts-heading h2 {
+    font-size: 16px;
+  }
+}
